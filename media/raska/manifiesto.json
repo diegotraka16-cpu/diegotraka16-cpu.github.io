@@ -1,0 +1,527 @@
+{
+ "medios": {
+  "teaser": {
+   "completa": "teaser.completa.mp4",
+   "duracion": 38.0,
+   "bucle_mp4": "teaser.bucle.mp4",
+   "bucle_webm": "teaser.bucle.webm",
+   "poster": "teaser.poster.webp",
+   "ancho": 1600,
+   "alto": 900,
+   "sonido": true
+  },
+  "rueda-prensa": {
+   "completa": "rueda-prensa.completa.mp4",
+   "duracion": 1173.2,
+   "bucle_mp4": "rueda-prensa.bucle.mp4",
+   "bucle_webm": "rueda-prensa.bucle.webm",
+   "poster": "rueda-prensa.poster.webp",
+   "ancho": 1600,
+   "alto": 900,
+   "sonido": true
+  },
+  "carrusel-34": {
+   "fotos": [
+    {
+     "archivo": "carrusel-34.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "carrusel-34.3240.webp",
+     "ancho": 3240
+    }
+   ],
+   "ancho": 3240,
+   "alto": 1440
+  },
+  "carrusel-45": {
+   "fotos": [
+    {
+     "archivo": "carrusel-45.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "carrusel-45.3240.webp",
+     "ancho": 3240
+    }
+   ],
+   "ancho": 3241,
+   "alto": 1355
+  },
+  "pantalon-5519": {
+   "fotos": [
+    {
+     "archivo": "pantalon-5519.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "pantalon-5519.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "pantalon-5519.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 4640,
+   "alto": 6960
+  },
+  "pantalon-5623": {
+   "fotos": [
+    {
+     "archivo": "pantalon-5623.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "pantalon-5623.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "pantalon-5623.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 4640,
+   "alto": 6960
+  },
+  "pantalon-5971": {
+   "fotos": [
+    {
+     "archivo": "pantalon-5971.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "pantalon-5971.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "pantalon-5971.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 4640,
+   "alto": 6960
+  },
+  "clip-5778": {
+   "bucle_mp4": "clip-5778.bucle.mp4",
+   "bucle_webm": "clip-5778.bucle.webm",
+   "poster": "clip-5778.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "clip-5780": {
+   "bucle_mp4": "clip-5780.bucle.mp4",
+   "bucle_webm": "clip-5780.bucle.webm",
+   "poster": "clip-5780.poster.webp",
+   "ancho": 1600,
+   "alto": 900,
+   "sonido": true
+  },
+  "presentacion-dani": {
+   "bucle_mp4": "presentacion-dani.bucle.mp4",
+   "bucle_webm": "presentacion-dani.bucle.webm",
+   "poster": "presentacion-dani.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "presentacion-aitor": {
+   "bucle_mp4": "presentacion-aitor.bucle.mp4",
+   "bucle_webm": "presentacion-aitor.bucle.webm",
+   "poster": "presentacion-aitor.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "pantalla-partida": {
+   "bucle_mp4": "pantalla-partida.bucle.mp4",
+   "bucle_webm": "pantalla-partida.bucle.webm",
+   "poster": "pantalla-partida.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "short-01": {
+   "bucle_mp4": "short-01.bucle.mp4",
+   "bucle_webm": "short-01.bucle.webm",
+   "poster": "short-01.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "short-03": {
+   "bucle_mp4": "short-03.bucle.mp4",
+   "bucle_webm": "short-03.bucle.webm",
+   "poster": "short-03.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "short-05": {
+   "bucle_mp4": "short-05.bucle.mp4",
+   "bucle_webm": "short-05.bucle.webm",
+   "poster": "short-05.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "short-12": {
+   "bucle_mp4": "short-12.bucle.mp4",
+   "bucle_webm": "short-12.bucle.webm",
+   "poster": "short-12.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "fotografa-2030": {
+   "fotos": [
+    {
+     "archivo": "fotografa-2030.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "fotografa-2030.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "fotografa-2030.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3936,
+   "alto": 2216
+  },
+  "fotografa-2039-4": {
+   "fotos": [
+    {
+     "archivo": "fotografa-2039-4.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "fotografa-2039-4.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "fotografa-2039-4.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3936,
+   "alto": 2216
+  },
+  "fotografa-2034-2": {
+   "fotos": [
+    {
+     "archivo": "fotografa-2034-2.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "fotografa-2034-2.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "fotografa-2034-2.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3936,
+   "alto": 2216
+  },
+  "fotografa-2025": {
+   "fotos": [
+    {
+     "archivo": "fotografa-2025.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "fotografa-2025.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "fotografa-2025.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3936,
+   "alto": 2216
+  },
+  "luca-2124": {
+   "fotos": [
+    {
+     "archivo": "luca-2124.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "luca-2124.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "luca-2124.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 5184,
+   "alto": 3456
+  },
+  "iphone-2124-2": {
+   "fotos": [
+    {
+     "archivo": "iphone-2124-2.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "iphone-2124-2.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "iphone-2124-2.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 4032,
+   "alto": 3024
+  },
+  "iphone-1950-2": {
+   "fotos": [
+    {
+     "archivo": "iphone-1950-2.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "iphone-1950-2.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "iphone-1950-2.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3016,
+   "alto": 4024
+  },
+  "iphone-2106-5": {
+   "fotos": [
+    {
+     "archivo": "iphone-2106-5.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "iphone-2106-5.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "iphone-2106-5.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3016,
+   "alto": 4024
+  },
+  "lucis-025": {
+   "fotos": [
+    {
+     "archivo": "lucis-025.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "lucis-025.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "lucis-025.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 6000,
+   "alto": 4000
+  },
+  "entrada-aitor": {
+   "audio": "entrada-aitor.m4a",
+   "duracion": 288.58
+  },
+  "entrada-dani": {
+   "audio": "entrada-dani.m4a",
+   "duracion": 293.17
+  },
+  "historia-pelea": {
+   "bucle_mp4": "historia-pelea.bucle.mp4",
+   "bucle_webm": "historia-pelea.bucle.webm",
+   "poster": "historia-pelea.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": false
+  },
+  "historia-djs": {
+   "bucle_mp4": "historia-djs.bucle.mp4",
+   "bucle_webm": "historia-djs.bucle.webm",
+   "poster": "historia-djs.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": false
+  },
+  "poster-dani": {
+   "fotos": [
+    {
+     "archivo": "poster-dani.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "poster-dani.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "poster-dani.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3750,
+   "alto": 5250
+  },
+  "poster-aitor": {
+   "fotos": [
+    {
+     "archivo": "poster-aitor.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "poster-aitor.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "poster-aitor.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3750,
+   "alto": 5250
+  },
+  "presentacion-dani-h": {
+   "bucle_mp4": "presentacion-dani-h.bucle.mp4",
+   "bucle_webm": "presentacion-dani-h.bucle.webm",
+   "poster": "presentacion-dani-h.poster.webp",
+   "ancho": 1600,
+   "alto": 900,
+   "sonido": true
+  },
+  "presentacion-aitor-h": {
+   "bucle_mp4": "presentacion-aitor-h.bucle.mp4",
+   "bucle_webm": "presentacion-aitor-h.bucle.webm",
+   "poster": "presentacion-aitor-h.poster.webp",
+   "ancho": 1600,
+   "alto": 900,
+   "sonido": true
+  },
+  "pesaje": {
+   "bucle_mp4": "pesaje.bucle.mp4",
+   "bucle_webm": "pesaje.bucle.webm",
+   "poster": "pesaje.poster.webp",
+   "ancho": 1280,
+   "alto": 720,
+   "sonido": true
+  },
+  "pantalones-dani": {
+   "animacion": "pantalones-dani.anim.webp",
+   "poster": "pantalones-dani.poster.webp",
+   "ancho": 900,
+   "alto": 1350,
+   "duracion": 4.0,
+   "fotogramas": [
+    "pantalones-dani.f0.webp",
+    "pantalones-dani.f1.webp",
+    "pantalones-dani.f2.webp",
+    "pantalones-dani.f3.webp",
+    "pantalones-dani.f4.webp",
+    "pantalones-dani.f5.webp",
+    "pantalones-dani.f6.webp",
+    "pantalones-dani.f7.webp"
+   ],
+   "tiempos": [
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500
+   ]
+  },
+  "pantalones-aitor": {
+   "animacion": "pantalones-aitor.anim.webp",
+   "poster": "pantalones-aitor.poster.webp",
+   "ancho": 900,
+   "alto": 1350,
+   "duracion": 4.0,
+   "fotogramas": [
+    "pantalones-aitor.f0.webp",
+    "pantalones-aitor.f1.webp",
+    "pantalones-aitor.f2.webp",
+    "pantalones-aitor.f3.webp",
+    "pantalones-aitor.f4.webp",
+    "pantalones-aitor.f5.webp",
+    "pantalones-aitor.f6.webp",
+    "pantalones-aitor.f7.webp"
+   ],
+   "tiempos": [
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500
+   ]
+  },
+  "pesaje-tiktok-03": {
+   "bucle_mp4": "pesaje-tiktok-03.bucle.mp4",
+   "bucle_webm": "pesaje-tiktok-03.bucle.webm",
+   "poster": "pesaje-tiktok-03.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "pesaje-tiktok-02": {
+   "bucle_mp4": "pesaje-tiktok-02.bucle.mp4",
+   "bucle_webm": "pesaje-tiktok-02.bucle.webm",
+   "poster": "pesaje-tiktok-02.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "pesaje-tiktok-11": {
+   "bucle_mp4": "pesaje-tiktok-11.bucle.mp4",
+   "bucle_webm": "pesaje-tiktok-11.bucle.webm",
+   "poster": "pesaje-tiktok-11.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  },
+  "pesaje-tiktok-05": {
+   "bucle_mp4": "pesaje-tiktok-05.bucle.mp4",
+   "bucle_webm": "pesaje-tiktok-05.bucle.webm",
+   "poster": "pesaje-tiktok-05.poster.webp",
+   "ancho": 720,
+   "alto": 1280,
+   "sonido": true
+  }
+ },
+ "texturas": {
+  "rojo": {
+   "textura": "assets/texturas/rojo.webp",
+   "ancho": 2400,
+   "alto": 1422
+  },
+  "suciedad": {
+   "textura": "assets/texturas/suciedad.webp",
+   "ancho": 2048,
+   "alto": 1365
+  },
+  "hormigon": {
+   "textura": "assets/texturas/hormigon.webp",
+   "ancho": 2048,
+   "alto": 1152
+  }
+ }
+}

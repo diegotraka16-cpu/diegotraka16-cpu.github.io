@@ -1,0 +1,166 @@
+{
+ "medios": {
+  "mural-16": {
+   "fotos": [
+    {
+     "archivo": "mural-16.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "mural-16.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "mural-16.1800.webp",
+     "ancho": 1800
+    }
+   ],
+   "ancho": 1800,
+   "alto": 1196
+  },
+  "mural-14": {
+   "fotos": [
+    {
+     "archivo": "mural-14.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "mural-14.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "mural-14.1800.webp",
+     "ancho": 1800
+    }
+   ],
+   "ancho": 1800,
+   "alto": 1196
+  },
+  "mural-15": {
+   "fotos": [
+    {
+     "archivo": "mural-15.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "mural-15.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "mural-15.1800.webp",
+     "ancho": 1800
+    }
+   ],
+   "ancho": 1800,
+   "alto": 1196
+  },
+  "proceso-09": {
+   "fotos": [
+    {
+     "archivo": "proceso-09.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "proceso-09.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "proceso-09.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 4288,
+   "alto": 2848
+  },
+  "proceso-12": {
+   "fotos": [
+    {
+     "archivo": "proceso-12.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "proceso-12.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "proceso-12.1800.webp",
+     "ancho": 1800
+    }
+   ],
+   "ancho": 1800,
+   "alto": 1196
+  },
+  "proceso-11": {
+   "fotos": [
+    {
+     "archivo": "proceso-11.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "proceso-11.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "proceso-11.1800.webp",
+     "ancho": 1800
+    }
+   ],
+   "ancho": 1800,
+   "alto": 1196
+  },
+  "antes-06": {
+   "fotos": [
+    {
+     "archivo": "antes-06.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "antes-06.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "antes-06.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 4288,
+   "alto": 2848
+  },
+  "antes-03": {
+   "fotos": [
+    {
+     "archivo": "antes-03.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "antes-03.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "antes-03.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 4288,
+   "alto": 2848
+  },
+  "antes-01": {
+   "fotos": [
+    {
+     "archivo": "antes-01.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "antes-01.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "antes-01.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 4288,
+   "alto": 2848
+  }
+ }
+}

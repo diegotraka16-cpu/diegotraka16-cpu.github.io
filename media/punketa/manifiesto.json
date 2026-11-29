@@ -1,0 +1,220 @@
+{
+ "medios": {
+  "portada-revista": {
+   "fotos": [
+    {
+     "archivo": "portada-revista.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "portada-revista.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "portada-revista.1771.webp",
+     "ancho": 1771
+    }
+   ],
+   "ancho": 1771,
+   "alto": 2391
+  },
+  "p002": {
+   "fotos": [
+    {
+     "archivo": "p002.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "p002.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "p002.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3510,
+   "alto": 4740
+  },
+  "p014": {
+   "fotos": [
+    {
+     "archivo": "p014.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "p014.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "p014.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3510,
+   "alto": 4740
+  },
+  "p040": {
+   "fotos": [
+    {
+     "archivo": "p040.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "p040.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "p040.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3510,
+   "alto": 4740
+  },
+  "p062": {
+   "fotos": [
+    {
+     "archivo": "p062.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "p062.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "p062.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3510,
+   "alto": 4740
+  },
+  "p066": {
+   "fotos": [
+    {
+     "archivo": "p066.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "p066.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "p066.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3510,
+   "alto": 4740
+  },
+  "p084": {
+   "fotos": [
+    {
+     "archivo": "p084.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "p084.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "p084.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3510,
+   "alto": 4740
+  },
+  "p118": {
+   "fotos": [
+    {
+     "archivo": "p118.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "p118.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "p118.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3510,
+   "alto": 4740
+  },
+  "p064-065": {
+   "fotos": [
+    {
+     "archivo": "p064-065.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "p064-065.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "p064-065.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3580,
+   "alto": 2416
+  },
+  "p054-055": {
+   "fotos": [
+    {
+     "archivo": "p054-055.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "p054-055.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "p054-055.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3580,
+   "alto": 2416
+  },
+  "foto-08": {
+   "fotos": [
+    {
+     "archivo": "foto-08.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "foto-08.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "foto-08.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "foto-09": {
+   "fotos": [
+    {
+     "archivo": "foto-09.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "foto-09.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "foto-09.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  }
+ }
+}
