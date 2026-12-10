@@ -437,6 +437,478 @@
    ],
    "ancho": 3602,
    "alto": 5403
+  },
+  "look1-cuerpo": {
+   "fotos": [
+    {
+     "archivo": "look1-cuerpo.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look1-cuerpo.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look1-cuerpo.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look1-retrato": {
+   "fotos": [
+    {
+     "archivo": "look1-retrato.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look1-retrato.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look1-retrato.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look1-detalle-1": {
+   "fotos": [
+    {
+     "archivo": "look1-detalle-1.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look1-detalle-1.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look1-detalle-1.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look1-detalle-2": {
+   "fotos": [
+    {
+     "archivo": "look1-detalle-2.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look1-detalle-2.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look1-detalle-2.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look1-detalle-3": {
+   "fotos": [
+    {
+     "archivo": "look1-detalle-3.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look1-detalle-3.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look1-detalle-3.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look2-cuerpo": {
+   "fotos": [
+    {
+     "archivo": "look2-cuerpo.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look2-cuerpo.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look2-cuerpo.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3551,
+   "alto": 5327
+  },
+  "look2-retrato": {
+   "fotos": [
+    {
+     "archivo": "look2-retrato.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look2-retrato.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look2-retrato.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look2-detalle-1": {
+   "fotos": [
+    {
+     "archivo": "look2-detalle-1.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look2-detalle-1.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look2-detalle-1.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look2-detalle-2": {
+   "fotos": [
+    {
+     "archivo": "look2-detalle-2.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look2-detalle-2.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look2-detalle-2.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look2-detalle-3": {
+   "fotos": [
+    {
+     "archivo": "look2-detalle-3.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look2-detalle-3.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look2-detalle-3.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look3-cuerpo": {
+   "fotos": [
+    {
+     "archivo": "look3-cuerpo.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look3-cuerpo.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look3-cuerpo.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3537,
+   "alto": 5305
+  },
+  "look3-retrato": {
+   "fotos": [
+    {
+     "archivo": "look3-retrato.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look3-retrato.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look3-retrato.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look3-detalle-1": {
+   "fotos": [
+    {
+     "archivo": "look3-detalle-1.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look3-detalle-1.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look3-detalle-1.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "look3-detalle-2": {
+   "fotos": [
+    {
+     "archivo": "look3-detalle-2.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look3-detalle-2.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look3-detalle-2.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3269,
+   "alto": 4903
+  },
+  "look3-detalle-3": {
+   "fotos": [
+    {
+     "archivo": "look3-detalle-3.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "look3-detalle-3.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "look3-detalle-3.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 3744,
+   "alto": 5616
+  },
+  "producto-todo": {
+   "fotos": [
+    {
+     "archivo": "producto-todo.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "producto-todo.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "producto-todo.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "producto-carpeta": {
+   "fotos": [
+    {
+     "archivo": "producto-carpeta.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "producto-carpeta.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "producto-carpeta.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "producto-caja": {
+   "fotos": [
+    {
+     "archivo": "producto-caja.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "producto-caja.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "producto-caja.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "producto-carpeta-pie": {
+   "fotos": [
+    {
+     "archivo": "producto-carpeta-pie.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "producto-carpeta-pie.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "producto-carpeta-pie.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "producto-carpeta-abierta": {
+   "fotos": [
+    {
+     "archivo": "producto-carpeta-abierta.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "producto-carpeta-abierta.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "producto-carpeta-abierta.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "producto-portatrajes": {
+   "fotos": [
+    {
+     "archivo": "producto-portatrajes.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "producto-portatrajes.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "producto-portatrajes.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "producto-asas": {
+   "fotos": [
+    {
+     "archivo": "producto-asas.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "producto-asas.1280.webp",
+     "ancho": 1280
+    }
+   ],
+   "ancho": 1280,
+   "alto": 1920
+  },
+  "producto-interior": {
+   "fotos": [
+    {
+     "archivo": "producto-interior.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "producto-interior.1280.webp",
+     "ancho": 1280
+    }
+   ],
+   "ancho": 1280,
+   "alto": 1920
+  },
+  "producto-traje": {
+   "fotos": [
+    {
+     "archivo": "producto-traje.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "producto-traje.1280.webp",
+     "ancho": 1280
+    }
+   ],
+   "ancho": 1280,
+   "alto": 1920
+  },
+  "look1-secuencia": {
+   "secuencia": [
+    "look1-secuencia.s0.webp",
+    "look1-secuencia.s1.webp",
+    "look1-secuencia.s2.webp",
+    "look1-secuencia.s3.webp",
+    "look1-secuencia.s4.webp"
+   ],
+   "ancho": 1600,
+   "alto": 2400
+  },
+  "look2-secuencia": {
+   "secuencia": [
+    "look2-secuencia.s0.webp",
+    "look2-secuencia.s1.webp",
+    "look2-secuencia.s2.webp",
+    "look2-secuencia.s3.webp",
+    "look2-secuencia.s4.webp"
+   ],
+   "ancho": 1280,
+   "alto": 1920
+  },
+  "look3-secuencia": {
+   "secuencia": [
+    "look3-secuencia.s0.webp",
+    "look3-secuencia.s1.webp",
+    "look3-secuencia.s2.webp",
+    "look3-secuencia.s3.webp",
+    "look3-secuencia.s4.webp"
+   ],
+   "ancho": 1600,
+   "alto": 2400
+  },
+  "lookbook-secuencia": {
+   "secuencia": [
+    "lookbook-secuencia.s0.webp",
+    "lookbook-secuencia.s1.webp",
+    "lookbook-secuencia.s2.webp"
+   ],
+   "ancho": 1600,
+   "alto": 1067
+  },
+  "portatrajes-secuencia": {
+   "secuencia": [
+    "portatrajes-secuencia.s0.webp",
+    "portatrajes-secuencia.s1.webp",
+    "portatrajes-secuencia.s2.webp",
+    "portatrajes-secuencia.s3.webp"
+   ],
+   "ancho": 1280,
+   "alto": 1920
   }
  }
 }

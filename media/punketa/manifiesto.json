@@ -215,6 +215,590 @@
    ],
    "ancho": 1920,
    "alto": 1280
+  },
+  "revista": {
+   "secuencia": [
+    "revista.s0.webp",
+    "revista.s1.webp",
+    "revista.s2.webp",
+    "revista.s3.webp",
+    "revista.s4.webp",
+    "revista.s5.webp",
+    "revista.s6.webp"
+   ],
+   "seleccion_en_dobles": [
+    1,
+    4,
+    8,
+    13,
+    16,
+    28,
+    42
+   ],
+   "dobles": [
+    "revista.d0.webp",
+    "revista.d1.webp",
+    "revista.d2.webp",
+    "revista.d3.webp",
+    "revista.d4.webp",
+    "revista.d5.webp",
+    "revista.d6.webp",
+    "revista.d7.webp",
+    "revista.d8.webp",
+    "revista.d9.webp",
+    "revista.d10.webp",
+    "revista.d11.webp",
+    "revista.d12.webp",
+    "revista.d13.webp",
+    "revista.d14.webp",
+    "revista.d15.webp",
+    "revista.d16.webp",
+    "revista.d17.webp",
+    "revista.d18.webp",
+    "revista.d19.webp",
+    "revista.d20.webp",
+    "revista.d21.webp",
+    "revista.d22.webp",
+    "revista.d23.webp",
+    "revista.d24.webp",
+    "revista.d25.webp",
+    "revista.d26.webp",
+    "revista.d27.webp",
+    "revista.d28.webp",
+    "revista.d29.webp",
+    "revista.d30.webp",
+    "revista.d31.webp",
+    "revista.d32.webp",
+    "revista.d33.webp",
+    "revista.d34.webp",
+    "revista.d35.webp",
+    "revista.d36.webp",
+    "revista.d37.webp",
+    "revista.d38.webp",
+    "revista.d39.webp",
+    "revista.d40.webp",
+    "revista.d41.webp",
+    "revista.d42.webp",
+    "revista.d43.webp",
+    "revista.d44.webp",
+    "revista.d45.webp",
+    "revista.d46.webp",
+    "revista.d47.webp",
+    "revista.d48.webp",
+    "revista.d49.webp",
+    "revista.d50.webp",
+    "revista.d51.webp",
+    "revista.d52.webp",
+    "revista.d53.webp",
+    "revista.d54.webp",
+    "revista.d55.webp",
+    "revista.d56.webp",
+    "revista.d57.webp",
+    "revista.d58.webp",
+    "revista.d59.webp",
+    "revista.d60.webp",
+    "revista.d61.webp",
+    "revista.d62.webp",
+    "revista.d63.webp",
+    "revista.d64.webp",
+    "revista.d65.webp",
+    "revista.d66.webp",
+    "revista.d67.webp",
+    "revista.d68.webp",
+    "revista.d69.webp",
+    "revista.d70.webp",
+    "revista.d71.webp"
+   ],
+   "pares": [
+    [
+     "revista.p002.webp",
+     "revista.p003.webp"
+    ],
+    [
+     "revista.p004.webp",
+     "revista.p005.webp"
+    ],
+    [
+     "revista.p006.webp",
+     "revista.p007.webp"
+    ],
+    [
+     "revista.p008.webp",
+     "revista.p009.webp"
+    ],
+    [
+     "revista.p010.webp",
+     "revista.p011.webp"
+    ],
+    [
+     "revista.p012.webp",
+     "revista.p013.webp"
+    ],
+    [
+     "revista.p014.webp",
+     "revista.p015.webp"
+    ],
+    [
+     "revista.p016.webp",
+     "revista.p017.webp"
+    ],
+    [
+     "revista.p018.webp",
+     "revista.p019.webp"
+    ],
+    [
+     "revista.p020.webp",
+     "revista.p021.webp"
+    ],
+    [
+     "revista.p022.webp",
+     "revista.p023.webp"
+    ],
+    [
+     "revista.p024.webp",
+     "revista.p025.webp"
+    ],
+    [
+     "revista.p026.webp",
+     "revista.p027.webp"
+    ],
+    [
+     "revista.p028.webp",
+     "revista.p029.webp"
+    ],
+    [
+     "revista.p030.webp",
+     "revista.p031.webp"
+    ],
+    [
+     "revista.p032.webp",
+     "revista.p033.webp"
+    ],
+    [
+     "revista.p034.webp",
+     "revista.p035.webp"
+    ],
+    [
+     "revista.p036.webp",
+     "revista.p037.webp"
+    ],
+    [
+     "revista.p038.webp",
+     "revista.p039.webp"
+    ],
+    [
+     "revista.p040.webp",
+     "revista.p041.webp"
+    ],
+    [
+     "revista.p042.webp",
+     "revista.p043.webp"
+    ],
+    [
+     "revista.p044.webp",
+     "revista.p045.webp"
+    ],
+    [
+     "revista.p046.webp",
+     "revista.p047.webp"
+    ],
+    [
+     "revista.p048.webp",
+     "revista.p049.webp"
+    ],
+    [
+     "revista.p050.webp",
+     "revista.p051.webp"
+    ],
+    [
+     "revista.p052.webp",
+     "revista.p053.webp"
+    ],
+    [
+     "revista.p054.webp",
+     "revista.p055.webp"
+    ],
+    [
+     "revista.p056.webp",
+     "revista.p057.webp"
+    ],
+    [
+     "revista.p058.webp",
+     "revista.p059.webp"
+    ],
+    [
+     "revista.p060.webp",
+     "revista.p061.webp"
+    ],
+    [
+     "revista.p062.webp",
+     "revista.p063.webp"
+    ],
+    [
+     "revista.p064.webp",
+     "revista.p065.webp"
+    ],
+    [
+     "revista.p066.webp",
+     "revista.p067.webp"
+    ],
+    [
+     "revista.p068.webp",
+     "revista.p069.webp"
+    ],
+    [
+     "revista.p070.webp",
+     "revista.p071.webp"
+    ],
+    [
+     "revista.p072.webp",
+     "revista.p073.webp"
+    ],
+    [
+     "revista.p074.webp",
+     "revista.p075.webp"
+    ],
+    [
+     "revista.p076.webp",
+     "revista.p077.webp"
+    ],
+    [
+     "revista.p078.webp",
+     "revista.p079.webp"
+    ],
+    [
+     "revista.p080.webp",
+     "revista.p081.webp"
+    ],
+    [
+     "revista.p082.webp",
+     "revista.p083.webp"
+    ],
+    [
+     "revista.p084.webp",
+     "revista.p085.webp"
+    ],
+    [
+     "revista.p086.webp",
+     "revista.p087.webp"
+    ],
+    [
+     "revista.p088.webp",
+     "revista.p089.webp"
+    ],
+    [
+     "revista.p090.webp",
+     "revista.p091.webp"
+    ],
+    [
+     "revista.p092.webp",
+     "revista.p093.webp"
+    ],
+    [
+     "revista.p094.webp",
+     "revista.p095.webp"
+    ],
+    [
+     "revista.p096.webp",
+     "revista.p097.webp"
+    ],
+    [
+     "revista.p098.webp",
+     "revista.p099.webp"
+    ],
+    [
+     "revista.p100.webp",
+     "revista.p101.webp"
+    ],
+    [
+     "revista.p102.webp",
+     "revista.p103.webp"
+    ],
+    [
+     "revista.p104.webp",
+     "revista.p105.webp"
+    ],
+    [
+     "revista.p106.webp",
+     "revista.p107.webp"
+    ],
+    [
+     "revista.p108.webp",
+     "revista.p109.webp"
+    ],
+    [
+     "revista.p110.webp",
+     "revista.p111.webp"
+    ],
+    [
+     "revista.p112.webp",
+     "revista.p113.webp"
+    ],
+    [
+     "revista.p114.webp",
+     "revista.p115.webp"
+    ],
+    [
+     "revista.p116.webp",
+     "revista.p117.webp"
+    ],
+    [
+     "revista.p118.webp",
+     "revista.p119.webp"
+    ],
+    [
+     "revista.p120.webp",
+     "revista.p121.webp"
+    ],
+    [
+     "revista.p122.webp",
+     "revista.p123.webp"
+    ],
+    [
+     "revista.p124.webp",
+     "revista.p125.webp"
+    ],
+    [
+     "revista.p126.webp",
+     "revista.p127.webp"
+    ],
+    [
+     "revista.p128.webp",
+     "revista.p129.webp"
+    ],
+    [
+     "revista.p130.webp",
+     "revista.p131.webp"
+    ],
+    [
+     "revista.p132.webp",
+     "revista.p133.webp"
+    ],
+    [
+     "revista.p134.webp",
+     "revista.p135.webp"
+    ],
+    [
+     "revista.p136.webp",
+     "revista.p137.webp"
+    ],
+    [
+     "revista.p138.webp",
+     "revista.p139.webp"
+    ],
+    [
+     "revista.p140.webp",
+     "revista.p141.webp"
+    ],
+    [
+     "revista.p142.webp",
+     "revista.p143.webp"
+    ],
+    [
+     "revista.p144.webp",
+     "revista.p145.webp"
+    ]
+   ],
+   "ancho": 1600,
+   "alto": 1067
+  },
+  "impresa-07": {
+   "fotos": [
+    {
+     "archivo": "impresa-07.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "impresa-07.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "impresa-07.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "impresa-09": {
+   "fotos": [
+    {
+     "archivo": "impresa-09.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "impresa-09.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "impresa-09.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "impresa-08": {
+   "fotos": [
+    {
+     "archivo": "impresa-08.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "impresa-08.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "impresa-08.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "impresa-10": {
+   "fotos": [
+    {
+     "archivo": "impresa-10.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "impresa-10.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "impresa-10.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "impresa-02": {
+   "fotos": [
+    {
+     "archivo": "impresa-02.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "impresa-02.1280.webp",
+     "ancho": 1280
+    }
+   ],
+   "ancho": 1280,
+   "alto": 1920
+  },
+  "impresa-03": {
+   "fotos": [
+    {
+     "archivo": "impresa-03.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "impresa-03.1280.webp",
+     "ancho": 1280
+    }
+   ],
+   "ancho": 1280,
+   "alto": 1920
+  },
+  "impresa-01": {
+   "fotos": [
+    {
+     "archivo": "impresa-01.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "impresa-01.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "impresa-01.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "impresa-05": {
+   "fotos": [
+    {
+     "archivo": "impresa-05.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "impresa-05.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "impresa-05.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "impresa-04": {
+   "fotos": [
+    {
+     "archivo": "impresa-04.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "impresa-04.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "impresa-04.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "impresa-06": {
+   "fotos": [
+    {
+     "archivo": "impresa-06.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "impresa-06.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "impresa-06.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "portada-detalles": {
+   "secuencia": [
+    "portada-detalles.s0.webp",
+    "portada-detalles.s1.webp"
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "dorso-detalles": {
+   "secuencia": [
+    "dorso-detalles.s0.webp",
+    "dorso-detalles.s1.webp"
+   ],
+   "ancho": 1920,
+   "alto": 1280
+  },
+  "pasando-paginas": {
+   "secuencia": [
+    "pasando-paginas.s0.webp",
+    "pasando-paginas.s1.webp",
+    "pasando-paginas.s2.webp",
+    "pasando-paginas.s3.webp"
+   ],
+   "ancho": 1920,
+   "alto": 1280
   }
  }
 }
