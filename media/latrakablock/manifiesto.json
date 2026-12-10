@@ -489,6 +489,23 @@
    ],
    "ancho": 1800,
    "alto": 1196
+  },
+  "transformacion": {
+   "secuencia": [
+    "transformacion.s0.webp",
+    "transformacion.s1.webp",
+    "transformacion.s2.webp"
+   ],
+   "ancho": 1800,
+   "alto": 1200
+  },
+  "pintura": {
+   "secuencia": [
+    "pintura.s0.webp",
+    "pintura.s1.webp"
+   ],
+   "ancho": 1800,
+   "alto": 1200
   }
  }
 }

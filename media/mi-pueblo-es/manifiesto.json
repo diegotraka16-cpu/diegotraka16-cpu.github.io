@@ -1,1 +1,304 @@
-{"medios":{"pieza":{"duracion":677.01,"bucle_mp4":"pieza.bucle.mp4","bucle_webm":"pieza.bucle.webm","poster":"pieza.poster.webp","ancho":1280,"alto":720,"sonido":true},"elipa":{"fotos":[{"archivo":"elipa.800.webp","ancho":800},{"archivo":"elipa.1600.webp","ancho":1600},{"archivo":"elipa.1920.webp","ancho":1920}],"ancho":1920,"alto":1080},"cocina":{"fotos":[{"archivo":"cocina.800.webp","ancho":800},{"archivo":"cocina.1600.webp","ancho":1600},{"archivo":"cocina.1920.webp","ancho":1920}],"ancho":1920,"alto":1080},"glorieta-trillo":{"fotos":[{"archivo":"glorieta-trillo.1600.webp","ancho":1600},{"archivo":"glorieta-trillo.1920.webp","ancho":1920}],"ancho":1920,"alto":804},"tejados-trillo":{"fotos":[{"archivo":"tejados-trillo.1600.webp","ancho":1600},{"archivo":"tejados-trillo.1920.webp","ancho":1920}],"ancho":1920,"alto":804}}}
+{
+ "medios": {
+  "pieza": {
+   "bucle_mp4": "pieza.bucle.mp4",
+   "bucle_webm": "pieza.bucle.webm",
+   "poster": "pieza.poster.webp",
+   "ancho": 1280,
+   "alto": 720,
+   "sonido": true
+  },
+  "elipa": {
+   "fotos": [
+    {
+     "archivo": "elipa.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "elipa.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "elipa.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "cocina": {
+   "fotos": [
+    {
+     "archivo": "cocina.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "cocina.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "cocina.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "glorieta-trillo": {
+   "fotos": [
+    {
+     "archivo": "glorieta-trillo.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "glorieta-trillo.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 804
+  },
+  "tejados-trillo": {
+   "fotos": [
+    {
+     "archivo": "tejados-trillo.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "tejados-trillo.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 804
+  },
+  "rotulo-elipa": {
+   "bucle_mp4": "rotulo-elipa.bucle.mp4",
+   "bucle_webm": "rotulo-elipa.bucle.webm",
+   "poster": "rotulo-elipa.poster.webp",
+   "ancho": 1280,
+   "alto": 720,
+   "sonido": true
+  },
+  "casa-portal": {
+   "fotos": [
+    {
+     "archivo": "casa-portal.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "casa-portal.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "casa-portal.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "casa-fotos": {
+   "fotos": [
+    {
+     "archivo": "casa-fotos.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "casa-fotos.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "casa-fotos.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "casa-plato": {
+   "fotos": [
+    {
+     "archivo": "casa-plato.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "casa-plato.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "casa-plato.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "cascada": {
+   "bucle_mp4": "cascada.bucle.mp4",
+   "bucle_webm": "cascada.bucle.webm",
+   "poster": "cascada.poster.webp",
+   "ancho": 1280,
+   "alto": 720,
+   "sonido": true
+  },
+  "trillo-casa": {
+   "fotos": [
+    {
+     "archivo": "trillo-casa.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "trillo-casa.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "trillo-casa.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "trillo-termica": {
+   "fotos": [
+    {
+     "archivo": "trillo-termica.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "trillo-termica.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "trillo-termica.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "trillo-ruina": {
+   "fotos": [
+    {
+     "archivo": "trillo-ruina.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "trillo-ruina.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "trillo-ruina.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "trillo-tejados": {
+   "fotos": [
+    {
+     "archivo": "trillo-tejados.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "trillo-tejados.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "trillo-tejados.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "trillo-glorieta": {
+   "fotos": [
+    {
+     "archivo": "trillo-glorieta.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "trillo-glorieta.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "trillo-glorieta.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "noche-estarcido": {
+   "bucle_mp4": "noche-estarcido.bucle.mp4",
+   "bucle_webm": "noche-estarcido.bucle.webm",
+   "poster": "noche-estarcido.poster.webp",
+   "ancho": 1280,
+   "alto": 720,
+   "sonido": true
+  },
+  "noche-plantilla": {
+   "bucle_mp4": "noche-plantilla.bucle.mp4",
+   "bucle_webm": "noche-plantilla.bucle.webm",
+   "poster": "noche-plantilla.poster.webp",
+   "ancho": 1280,
+   "alto": 720,
+   "sonido": true
+  },
+  "noche-camara": {
+   "fotos": [
+    {
+     "archivo": "noche-camara.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "noche-camara.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "noche-camara.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "noche-poema": {
+   "fotos": [
+    {
+     "archivo": "noche-poema.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "noche-poema.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "noche-poema.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "pasillo": {
+   "bucle_mp4": "pasillo.bucle.mp4",
+   "bucle_webm": "pasillo.bucle.webm",
+   "poster": "pasillo.poster.webp",
+   "ancho": 1280,
+   "alto": 720,
+   "sonido": true
+  },
+  "llegada-trillo": {
+   "bucle_mp4": "llegada-trillo.bucle.mp4",
+   "bucle_webm": "llegada-trillo.bucle.webm",
+   "poster": "llegada-trillo.poster.webp",
+   "ancho": 1280,
+   "alto": 720,
+   "sonido": true
+  }
+ }
+}
