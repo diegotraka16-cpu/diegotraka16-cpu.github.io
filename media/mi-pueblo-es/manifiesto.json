@@ -4,8 +4,8 @@
    "bucle_mp4": "pieza.bucle.mp4",
    "bucle_webm": "pieza.bucle.webm",
    "poster": "pieza.poster.webp",
-   "ancho": 1280,
-   "alto": 720,
+   "ancho": 1920,
+   "alto": 1080,
    "sonido": true
   },
   "elipa": {
@@ -299,6 +299,392 @@
    "ancho": 1280,
    "alto": 720,
    "sonido": true
+  },
+  "resumen": {
+   "bucle_mp4": "resumen.bucle.mp4",
+   "bucle_webm": "resumen.bucle.webm",
+   "poster": "resumen.poster.webp",
+   "ancho": 1280,
+   "alto": 720,
+   "sonido": false
+  },
+  "stencil": {
+   "fotos": [
+    {
+     "archivo": "stencil.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "stencil.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "stencil.2400.webp",
+     "ancho": 2400
+    }
+   ],
+   "ancho": 2492,
+   "alto": 623
+  },
+  "plano-01": {
+   "fotos": [
+    {
+     "archivo": "plano-01.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-01.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-01.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-02": {
+   "fotos": [
+    {
+     "archivo": "plano-02.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-02.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-02.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-03": {
+   "fotos": [
+    {
+     "archivo": "plano-03.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-03.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-03.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-04": {
+   "fotos": [
+    {
+     "archivo": "plano-04.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-04.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-04.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-05": {
+   "fotos": [
+    {
+     "archivo": "plano-05.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-05.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-05.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-06": {
+   "fotos": [
+    {
+     "archivo": "plano-06.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-06.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-06.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-07": {
+   "fotos": [
+    {
+     "archivo": "plano-07.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-07.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-07.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-08": {
+   "fotos": [
+    {
+     "archivo": "plano-08.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-08.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-08.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-09": {
+   "fotos": [
+    {
+     "archivo": "plano-09.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-09.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-09.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-10": {
+   "fotos": [
+    {
+     "archivo": "plano-10.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-10.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-10.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-11": {
+   "fotos": [
+    {
+     "archivo": "plano-11.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-11.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-11.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-12": {
+   "fotos": [
+    {
+     "archivo": "plano-12.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-12.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-12.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-13": {
+   "fotos": [
+    {
+     "archivo": "plano-13.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-13.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-13.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-14": {
+   "fotos": [
+    {
+     "archivo": "plano-14.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-14.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-14.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-15": {
+   "fotos": [
+    {
+     "archivo": "plano-15.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-15.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-15.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-16": {
+   "fotos": [
+    {
+     "archivo": "plano-16.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-16.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-16.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-17": {
+   "fotos": [
+    {
+     "archivo": "plano-17.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-17.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-17.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-18": {
+   "fotos": [
+    {
+     "archivo": "plano-18.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-18.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-18.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-19": {
+   "fotos": [
+    {
+     "archivo": "plano-19.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-19.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-19.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
+  },
+  "plano-20": {
+   "fotos": [
+    {
+     "archivo": "plano-20.800.webp",
+     "ancho": 800
+    },
+    {
+     "archivo": "plano-20.1600.webp",
+     "ancho": 1600
+    },
+    {
+     "archivo": "plano-20.1920.webp",
+     "ancho": 1920
+    }
+   ],
+   "ancho": 1920,
+   "alto": 1080
   }
  }
 }
