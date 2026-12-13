@@ -479,6 +479,22 @@
    "ancho": 1920,
    "alto": 1080,
    "sonido": true
+  },
+  "detalle-logo": {
+   "secuencia": [
+    "detalle-logo.s0.webp",
+    "detalle-logo.s1.webp"
+   ],
+   "ancho": 1200,
+   "alto": 800
+  },
+  "detalle-interior": {
+   "secuencia": [
+    "detalle-interior.s0.webp",
+    "detalle-interior.s1.webp"
+   ],
+   "ancho": 1200,
+   "alto": 800
   }
  }
 }

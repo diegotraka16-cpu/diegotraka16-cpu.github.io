@@ -3,20 +3,16 @@
   "mural-16": {
    "fotos": [
     {
-     "archivo": "mural-16.800.webp",
-     "ancho": 800
-    },
-    {
      "archivo": "mural-16.1600.webp",
      "ancho": 1600
     },
     {
-     "archivo": "mural-16.1800.webp",
-     "ancho": 1800
+     "archivo": "mural-16.1756.webp",
+     "ancho": 1756
     }
    ],
-   "ancho": 1800,
-   "alto": 1196
+   "ancho": 1756,
+   "alto": 735
   },
   "mural-14": {
    "fotos": [
@@ -107,42 +103,6 @@
    ],
    "ancho": 1800,
    "alto": 1196
-  },
-  "antes-06": {
-   "fotos": [
-    {
-     "archivo": "antes-06.800.webp",
-     "ancho": 800
-    },
-    {
-     "archivo": "antes-06.1600.webp",
-     "ancho": 1600
-    },
-    {
-     "archivo": "antes-06.2400.webp",
-     "ancho": 2400
-    }
-   ],
-   "ancho": 4288,
-   "alto": 2848
-  },
-  "antes-03": {
-   "fotos": [
-    {
-     "archivo": "antes-03.800.webp",
-     "ancho": 800
-    },
-    {
-     "archivo": "antes-03.1600.webp",
-     "ancho": 1600
-    },
-    {
-     "archivo": "antes-03.2400.webp",
-     "ancho": 2400
-    }
-   ],
-   "ancho": 4288,
-   "alto": 2848
   },
   "antes-01": {
    "fotos": [
