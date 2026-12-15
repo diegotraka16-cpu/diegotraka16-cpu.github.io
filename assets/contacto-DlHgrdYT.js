@@ -1,4 +1,0 @@
-import{a as t,r as l,b as i}from"./index-mnB_r_e4.js";import{urlWhatsapp as p,urlGmail as d}from"./sobre-mi-CYqiFz7P.js";function h(){const a=i.contacto,r=[[a.telefono,p(a.whatsapp),"WhatsApp"],[a.correo.replace("@","@<wbr>"),d(a.correo),"Gmail"]].filter(Boolean),o=t("main","contacto tema");o.innerHTML='<h1 class="solo-lectores">Contacto</h1>';const e=t("section","cierre");return e.append(l("Contacto",{direccion:"abajo",etiqueta:"h2",clase:"cierre__rotulo",lado:"izq",diagonales:!1}),t("ul","creditos-lista contacto__lista",r.map(([c,n,s])=>`<li class="credito credito--der">
-            <a class="creditos-lista__nombre" href="${n}" target="_blank" rel="noopener">${c}</a>
-            <span class="credito__datos"><span class="credito__almohadillas" aria-hidden="true">${"#".repeat(s.length)}</span><span class="creditos-lista__rol">${s}</span></span>
-          </li>`).join(""))),o.append(e),{nodo:o}}export{h as montarContacto};
